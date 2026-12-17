@@ -2,6 +2,8 @@
 
 General overview of an n8n automation built for a made-to-order fashion retailer. Workflow files and business details are private.
 
+**[High-level design and flow diagrams](HLD.md)**
+
 ## The commercial task
 
 With cash on delivery, the courier collects the money. Someone has to confirm the amount matches before the order is closed.
